@@ -515,11 +515,14 @@ button { font: inherit; color: inherit; }
 .ar-item .ar-date { margin-top: .25rem; }
 .ar-date { color: var(--ink-3); font-variant-caps: all-small-caps; letter-spacing: .08em; font-size: 1.05rem; }
 .ar-head .ar-date { margin: .6rem 0 0; }
+.ar-head .ar-version { margin: 1.2rem 0 0; }
+.ar-item .ar-more { display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; }
 .ar-item .ar-more { margin-top: .6rem; }
 .ar-item .ar-more .more { font-size: 1.1rem; }
 .ar-toc { margin: 0 0 2.2rem; padding: 1rem 1.2rem; border: 1px solid var(--rule); border-radius: 4px; }
 .ar-toc ol { margin: 0; padding-left: 1.4rem; line-height: 1.5; }
 .ar-toc li { margin: .2rem 0; }
+.ar-toc ol.ar-toc-own { list-style: none; padding-left: 0; }
 .ar-toc a { color: var(--ink-2); text-decoration: none; }
 .ar-toc a:hover { color: var(--accent); text-decoration: underline; }
 .ar-article h2 { scroll-margin-top: 1rem; }
@@ -527,6 +530,15 @@ button { font: inherit; color: inherit; }
 .ar-article blockquote p.ar-source { font-style: normal; font-size: .85em; color: var(--ink-3); margin: .3em 0 0; }
 .ar-article blockquote p.ar-source em { font-style: italic; }
 .ar-article blockquote p.ar-source a { color: inherit; }
+.ar-article .footnote-ref { text-decoration: none; font-size: .7em; vertical-align: super; line-height: 0; padding: 0 .1em; font-weight: 600; }
+.ar-article .footnote-ref sup { font-size: inherit; vertical-align: baseline; }
+.ar-notes { font-size: .85em; line-height: 1.5; }
+.ar-notes .footnotes-title { margin-top: 2.2rem !important; }
+.ar-notes ol { padding-left: 1.6rem; }
+.ar-notes li { margin: .35rem 0; }
+.ar-notes li p { margin: 0; }
+.ar-notes li:target { background: color-mix(in srgb, var(--mark) 28%, transparent); border-radius: 3px; }
+.ar-notes .footnote-back { text-decoration: none; padding-left: .2em; }
 .ar-others { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1.4rem; }
 .ar-others h2 { font-size: 1.3rem; font-weight: 500; margin: 0 0 .5rem; }
 .ar-others ul { margin: 0; padding-left: 1.2rem; font-size: 1.15rem; }
