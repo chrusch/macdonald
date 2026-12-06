@@ -1048,6 +1048,8 @@ body.pv .note-pop { max-height: 60vh; overflow-y: auto; }
 .sc-common-table thead th { font-variant-caps: all-small-caps; letter-spacing: .08em; color: var(--ink-3); font-weight: 400; border-top: 0; }
 .sc-common-table tbody th { font-family: var(--display); font-weight: 600; font-size: 1.2rem; width: 40%; }
 .sc-common-table tbody th a { color: var(--ink); text-decoration: none; }
+.sc-common-table tr.sc-marked th a { text-decoration: underline dotted; text-decoration-color: var(--ink-3);
+  text-decoration-thickness: 1px; text-underline-offset: .22em; }
 .sc-highland .gl-item dt { font-size: 1.2rem; }
 @media print {
   .scots-common .sc-common-table { font-size: 10pt; }
