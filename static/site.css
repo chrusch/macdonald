@@ -407,6 +407,7 @@ button { font: inherit; color: inherit; }
 .book-cover { position: sticky; top: 1.5rem; }
 .book-info h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); font-weight: 500; line-height: 1.05; }
 .book-vol { font-family: var(--display); font-style: italic; font-size: 1.7rem; margin: .3rem 0 0; color: var(--ink-2); }
+.book-by { color: var(--ink-2); font-size: 1.15rem; margin: .6rem 0 0; }
 .book-subtitle { font-style: italic; color: var(--ink-2); font-size: 1.25rem; margin: .8rem 0 0; max-width: 40rem; }
 .facts { margin: 1.5rem 0 0; display: grid; gap: .45rem; max-width: 40rem; }
 .facts div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem; border-top: 1px solid var(--rule); padding-top: .45rem; }
@@ -832,6 +833,15 @@ details.listen .listen-panel li { margin: 0 0 .6rem; }
 .text blockquote p + p { margin-top: .5em; }
 .text .center { text-align: center; margin: .6em 0; }
 .text .center + .center { margin-top: 0; }
+/* Verse the print sets as verse, `::: {.verse}` round its blockquote (gm_wife_1924): each printed line a line, set in
+   only by the em and en spaces the print's indents measure, never
+   justified or hyphenated; a stanza is a paragraph. Upright, not the
+   italic of the Index of Quotations' own `.verse` above. Verse the print
+   sets flush right as a whole, ragged left, is `::: {.verse .right}`. */
+.text .verse { margin: 0; font-style: normal; color: inherit; line-height: inherit; }
+.text .verse blockquote p { text-align: left; hyphens: none; -webkit-hyphens: none; }
+.text .verse blockquote p + p { margin-top: .8em; }
+.text .verse.right blockquote p { text-align: right; }
 .text ol, .text ul { margin: .9em 0; padding-left: 1.6em; }
 .text li { margin: .35em 0; }
 .text ol li p, .text ul li p { margin: 0; }
@@ -844,6 +854,10 @@ details.listen .listen-panel li { margin: 0 0 .6rem; }
   :root:not([data-theme="light"]) .text .illustration img { mix-blend-mode: normal; filter: brightness(.82) sepia(.2); }
 }
 :root[data-theme="dark"] .text .illustration img { mix-blend-mode: normal; filter: brightness(.82) sepia(.2); }
+/* A leaf of several plates (generator/plates.py): two abreast where there is room. */
+.text .plate-leaf .illustration figcaption { font-variant: normal; letter-spacing: 0; line-height: 1.4; }
+.text .plate-group { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 0 1.5rem; margin: 1.8em 0; }
+.text .plate-group .illustration { flex: 1 1 14rem; max-width: 26rem; margin: .6em 0; }
 .text hr::after { content: "⁂"; color: var(--ink-3); }
 .text .smallcaps { letter-spacing: .04em; }
 .text .footnote-ref { text-decoration: none; font-size: .7em; vertical-align: super; line-height: 0; padding: 0 .1em; font-weight: 600; }
@@ -854,6 +868,10 @@ details.listen .listen-panel li { margin: 0 0 .6rem; }
 .text .footnotes li p { text-indent: 0; }
 .text .footnote-back { text-decoration: none; margin-left: .3em; }
 .text p:target, .text li:target, .text .line-block:target { background: color-mix(in srgb, var(--mark) 28%, transparent); border-radius: 3px; box-shadow: 0 0 0 .35em color-mix(in srgb, var(--mark) 28%, transparent), -.9em 0 0 -.6em var(--accent); }
+/* A printed page's first word, reached from the book's own index (printed_pages.py):
+   the paragraph is marked as a ¶ link marks it, and a bar shows where the page begins. */
+.text p:has(> span[id^="page-"]:target) { background: color-mix(in srgb, var(--mark) 28%, transparent); border-radius: 3px; box-shadow: 0 0 0 .35em color-mix(in srgb, var(--mark) 28%, transparent); }
+.text span[id^="page-"]:target::before { content: ""; display: inline-block; width: 2px; height: 1.05em; margin: 0 .2em 0 .05em; vertical-align: -.15em; background: var(--accent); }
 .pl {
   position: absolute; left: -1.6em; top: 0; width: 1.2em; text-indent: 0; text-align: center;
   color: var(--ink-3); text-decoration: none; opacity: 0; transition: opacity .15s; font-size: .8em; line-height: 2;
