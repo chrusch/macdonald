@@ -56,7 +56,7 @@ THE opportunity must not pass without thanking the many friends of the writer an
 
 First among these friends must be named the late Sir William Robertson Nicoll, who, having read the first half of the book, believed it would prove "one of the fullest records of a victorious faith in the whole history of the Christian Church"; but he did not live to read the second half. The book is in the next place indebted to Mrs. Crawford Noble of Aberdeen, George MacDonald's youngest sister, for having rescued from threatened flames a long series of letters from him to their father, almost every one of which is included. The writer's cousin, Robert Troup, of The Farm, Huntly, has been very helpful in contributing local and family information, while a more distant relative, Dr. John MacDonald of Kildrummy and William Will of *The Graphic*, have lent descriptive documents. Mrs. Arthur Morley Francis, Mrs. George MacDonald's sister, had set down at the writer's request, and in view of this work, many and delightful particulars about her own family in the 'forties; but she died in 1910. The writer's sister, Mrs. Cecil Brewer, has been wise and helpful in many suggestions. To James A. Campbell of Barbreck, learned in Celtic lore and Scottish history, and to Ernest Rhys warm thanks are due for pointed and illuminating criticism. Sir Leonard Powell and Mrs. Henry Hett have contributed certain useful items, the latter lending some early unpublished verse. Miss Rose Goodwin, more intimate with George MacDonald's works than anyone the writer knows, has given him sympathetic aid; and the Rev. Cyril H. Valentine of Arundel has helped with some apposite details; while a fellow student of George MacDonald, the Rev. Charles Green's reminiscences of their theological college are full of point and atmosphere; and Mrs. W. Carey Davies has lent invaluable letters. Last, but not least, to Joseph King, the writer's cousin, and his wife, Maude Egerton King, thanks are rendered for their patient weighings and endorsement.
 
-The list of those who have sent contributions, many of them referred to in the text, and who have given permission to publish letters, is a long one. Lady Lovelace and Lady Wentworth, have allowed the printing of Lady Byron's letters to George MacDonald; Mrs. Arthur Severn and Mr. Alexander Wedderburn, K.C., have sanctioned the inclusion of Ruskin's letters; Mr. and Mrs. C. Edmund Maurice have permitted the use of letters of Frederick Denison Maurice and Octavia Hill. The Hon. Wilfrid Ashley has approved the printing of a letter of Lord Mount-Temple and some extracts from his privately printed *Memorials*; Miss Rosamond Gilder, daughter of the late Richard Watson Gilder of New York, has granted the loan of her father's letters with full discretion in dealing with them. Albert Bigelow Paine, Mark Twain's biographer, has given permission to reprint a letter and certain words of appreciation. A few letters of other old friends of the family have been printed without their representatives' permission, it proving impossible to discover them. Messrs. G. Michelmore, of 5, Royal Opera Arcade, S.W., and Mr. C. Richardson, of *42a*, Rosamond Street, Chorlton-on-Medlock, Manchester, both firms being booksellers, have generously given the writer access to certain autograph letters of George MacDonald; while Messrs. Elliott and Fry have disinterestedly allowed the reproduction of several copyright photographs.
+The list of those who have sent contributions, many of them referred to in the text, and who have given permission to publish letters, is a long one. Lady Lovelace and Lady Wentworth, have allowed the printing of Lady Byron's letters to George MacDonald; Mrs. Arthur Severn and Mr. Alexander Wedderburn, K.C., have sanctioned the inclusion of Ruskin's letters; Mr. and Mrs. C. Edmund Maurice have permitted the use of letters of Frederick Denison Maurice and Octavia Hill. The Hon. Wilfrid Ashley has approved the printing of a letter of Lord Mount-Temple and some extracts from his privately printed *Memorials*; Miss Rosamond Gilder, daughter of the late Richard Watson Gilder of New York, has granted the loan of her father's letters with full discretion in dealing with them. Albert Bigelow Paine, Mark Twain's biographer, has given permission to reprint a letter and certain words of appreciation. A few letters of other old friends of the family have been printed without their representatives' permission, it proving impossible to discover them. Messrs. G. Michelmore, of 5, Royal Opera Arcade, S.W., and Mr. C. Richardson, of 42*a*, Rosamond Street, Chorlton-on-Medlock, Manchester, both firms being booksellers, have generously given the writer access to certain autograph letters of George MacDonald; while Messrs. Elliott and Fry have disinterestedly allowed the reproduction of several copyright photographs.
 
 Many other contributions, such as full notes of George MacDonald's lectures and sermons, personal incidents, declarations of his influence over people's lives and thoughts, have been sent, and should be included but for lack of space. The text is nevertheless indebted much to these kindnesses, for they give sense of his real spiritual dynamic.
 
@@ -393,19 +393,19 @@ Nearly a century old is this letter with its pretty Highland English. It has lai
 
 [^fn021]: Folded into the letter are some verses in the same handwriting, but more carefully penned two years approximately before my grandparents were married. I presume they are original and so transcribe them, though intrinsically they are of no great value:
 
-    "Gallow Hill,\
-    [some dozen miles from Huntly],\
-    29th May, 1820.
+             "Gallow Hill,\
+             [some dozen miles from Huntly],\
+               29th May, 1820.
 
     "We come, dear Jesus, to thy throne\
-    To open all our grief;\
+     To open all our grief;\
     Now send thy promised mercy down,\
-    And grant us quick relief.
+     And grant us quick relief.
 
     "Though Satan rage and flesh rebel,\
-    And unbelief arise,\
+     And unbelief arise,\
     We'll wait around his footstool still,\
-    For Jesus hears our cries.
+     For Jesus hears our cries.
 
     "Alas! but I am very dull this night after parting with my dear sister! O Lord, make me resigned to thy will.—[Helen]{.smallcaps}."
 
@@ -585,7 +585,9 @@ My father's love of horses and intimacy with every creature he handled date from
 
 [^fn048]: *Ranald Bannerman's Boyhood*, p. 54.
 
-He tells how they first learned to ride the plough-horses at watering time; how they would drop head and neck and shoulders like a certain toy-bird, causing the young riders a vague fear of falling over the height no longer defended by the uplifted crest; and then drink and drink till the riders' legs felt the horses' bodies swelling under them; then up and away again with quick refreshed stride or trot towards the paradise of their stalls. But for us came first the somewhat fearful pass of the stable-door, for they never stopped, like better educated horses, to let their riders dismount, but walked right in, and there was just room, by stooping low, to clear the top of the door. As we improved in equitation, we would go afield, to ride them home from the pasture, where they were fastened by chains to short stakes of iron driven into the earth. There was more of adventure here, for not only was the ride longer, but the horses were more frisky, and would sometimes set off at the gallop.[^fn049]
+He tells how they first learned to ride the plough-horses at watering time; how they would drop
+
+> head and neck and shoulders like a certain toy-bird, causing the young riders a vague fear of falling over the height no longer defended by the uplifted crest; and then drink and drink till the riders' legs felt the horses' bodies swelling under them; then up and away again with quick refreshed stride or trot towards the paradise of their stalls. But for us came first the somewhat fearful pass of the stable-door, for they never stopped, like better educated horses, to let their riders dismount, but walked right in, and there was just room, by stooping low, to clear the top of the door. As we improved in equitation, we would go afield, to ride them home from the pasture, where they were fastened by chains to short stakes of iron driven into the earth. There was more of adventure here, for not only was the ride longer, but the horses were more frisky, and would sometimes set off at the gallop.[^fn049]
 
 [^fn049]: Loc. cit.
 
@@ -602,7 +604,7 @@ Again in a letter to his father he speaks of running with his brother "through t
 It is only when the youthful imagination sees things in their full significance that they imprint themselves on the palimpsest of the brain in such wise that they will never be erased. As surely as Robert Burns's soul was translated into the mouse's when she lit upon her tragedy, so was George MacDonald's into the little hedgehog's:
 
 ::: {.verse}
-> A gray hedgehog ran\
+>         A gray hedgehog ran\
 > With tangled mesh of bristling spikes, and face\
 > Helplessly innocent, across the field:\
 > He let it run, and blessed it as it ran.[^fn051]
@@ -612,6 +614,7 @@ It is only when the youthful imagination sees things in their full significance 
 
 It was because of the boy's love for the plough-horse that, as he watched its kindly labour, he became that horse, felt as it felt, leaned against collar with its great weight, quick cropped at a tussock at the turn, and worked no less hard for that moment's lapse from duty. Only because of his magical gift could himself, unskilled in ploughing, have written of ploughman's love and horses' obedience as he sets them before us in *A Hidden Life*—the "Classic Epic of Student Life in Aberdeen," as Sir William Duguid Geddes, his fellow student and late Principal of the University, names this poem.
 
+::: {.verse}
 > With sure eye,\
 > He saw the horses keep the arrow-track;\
 > He saw the swift share cut the measured sod;\
@@ -622,6 +625,7 @@ It was because of the boy's love for the plough-horse that, as he watched its ki
 > And hiding in a grave green sun-born grass,\
 > And daisies dipped in carmine: all must die,\
 > That others live, and they arise again.[^fn052]
+:::
 
 [^fn052]: *Poems*, 1857, p. 5; and *Poetical Works*, 1893, vol. i, p. 136; see also Sir Wm. Geddes' critique in *Blackwood* 1891, and quoted *infra* on p. 536.
 
@@ -749,10 +753,10 @@ School games were heroic, if furious, almost as bitter and dangerous as such amu
     "And then throw fair Strathbogie land,\
     His purpose was for to pursew,\
     And quhasoever durst gainstand\
-    That race they should full sairly rew;\
-    Then he bad all his men be trew,\
+     That race they should full sairly rew;\
+     Then he bad all his men be trew,\
     And him defend by forss and slicht,\
-    And promist them rewardis anew,\
+     And promist them rewardis anew,\
     And mak them men of meikle micht."
 
     (*Scottish Ballads, Tales and Songs*, by John Gilchrist, Edinburgh, 1815, vol. i, p. 31.)
@@ -782,7 +786,9 @@ IF a lad intended to enter for the Bursary Competition in Aberdeen, he would be 
 
 > If the School work was dry it was thorough. If that Academy had no sweetly shadowing trees, beyond still was the sea and the sky; and that court, morning and afternoon, was filled with the shouts of eager boys, kicking the football with mad rushings to and fro, and sometimes with wounds and faintings. . . . Shock-headed Highland colts, and rough Lowland steers, as many of them were, out of that group, out of the roughest of them would emerge in time a few gentlemen—large-hearted courteous gentlemen, for whom a man may thank God. . . .
 
-Though it is Robert Falconer's experiences thus described, we may be sure it was George MacDonald himself who would rush into the thick of the football game, fight like a maniac for one short burst, and then retire and look on. . . . But sometimes, looking up from his Virgil or his Latin version, he would fling down his dictionary or his pen, and fly in a straight line, like a sea-gull weary of lake and river, down to the waste shore of the great deep.[^fn068]
+Though it is Robert Falconer's experiences thus described, we may be sure it was George MacDonald himself who
+
+> would rush into the thick of the football game, fight like a maniac for one short burst, and then retire and look on. . . . But sometimes, looking up from his Virgil or his Latin version, he would fling down his dictionary or his pen, and fly in a straight line, like a sea-gull weary of lake and river, down to the waste shore of the great deep.[^fn068]
 
 [^fn068]: *Robert Falconer*, vol. ii, p. 53.
 
@@ -822,13 +828,17 @@ The next letter suggests that already the young student might be questioning the
 >
 > I was delighted when I heard the first bursar's name called out for £30. He is a poor lad from Orkney who was at the Grammar School with me, and was then a good scholar. He competed last year, and got only five pounds, but wouldn't keep it because it wouldn't keep him. . . .
 >
-> I hope by this time your business is settled. I am in some doubts whether or not I should study Chemistry. . . . The "business" probably concerned the difficult times ahead which threatened George's career at King's College. His father was suffering already from the low market prices incident to the changing corn-laws, while Dr. Kennedy and enlightened politicians in Aberdeen were loud in advocating their total repeal. So George was compelled to face the conflict between the conservatism of his upbringing and the new remedies that, as some believed, would cure all social ills.
+> I hope by this time your business is settled. I am in some doubts whether or not I should study Chemistry. . . .
+
+The "business" probably concerned the difficult times ahead which threatened George's career at King's College. His father was suffering already from the low market prices incident to the changing corn-laws, while Dr. Kennedy and enlightened politicians in Aberdeen were loud in advocating their total repeal. So George was compelled to face the conflict between the conservatism of his upbringing and the new remedies that, as some believed, would cure all social ills.
 
 The state of the poor in the city was terrible and must have wrung his young heart. Even if at home he believed that all poverty, such, for instance, as that of his grandmother's adoptions, must be due to the just anger of an outraged God, in Aberdeen
 
+::: {.verse}
 > The crowds of men, in whom a starving soul\
 > Cries through the windows of their hollow eyes\
 > For bare humanity,[^fn070]
+:::
 
 [^fn070]: "A Hidden Life," *Poetical Works*, vol. i, p. 150.
 
@@ -923,62 +933,64 @@ He appears to have written poetry more or less throughout these Aberdeen years. 
 
 That the second was inspired by Shelley's *Cloud* is obvious enough, but it is something more than imitative.
 
+::: {.verse}
 > [Song of the Spirit of Havoc]{.smallcaps}.
 >
 > I rise by night in the stormy light\
-> Of the Northern streamers' play;\
+>  Of the Northern streamers' play;\
 > I leave them behind in the gathering wind\
-> That drives to the South away.
+>  That drives to the South away.
 >
 > Adown we sweep on the ocean deep,\
-> And the waves begin their fray;\
+>  And the waves begin their fray;\
 > Along we rush, and their tops we brush\
-> Till they're crested with foaming spray.
+>  Till they're crested with foaming spray.
 >
 > On old Norway's shore I seek the roar\
-> Of the Maelstrom's whirlpool vast,\
+>  Of the Maelstrom's whirlpool vast,\
 > When, moored hard by, a vessel I spy,\
-> That rocks with uneasy mast:
+>  That rocks with uneasy mast:
 >
 > I dive below beneath the prow,\
-> And the straining cable clasp,\
+>  And the straining cable clasp,\
 > Then the creaking chain I snap in twain\
-> And the slippery keel I grasp.
+>  And the slippery keel I grasp.
 >
 > Aloft I sail on a cloud of hail,\
-> That drifts o'er the whitened land;\
+>  That drifts o'er the whitened land;\
 > Till on Aetna's height, 'mid the ruddy light\
-> Of the crater's lip, I stand.
+>  Of the crater's lip, I stand.
 >
 > Down, down I go; the fierce flames glow,\
-> And I stir their smouldering ire,\
+>  And I stir their smouldering ire,\
 > Then up I spring, nor need my wing,\
-> In a column of roaring fire.
+>  In a column of roaring fire.
 >
 > And the lava's glow, cast up from below,\
-> Lights over the sea my path,\
+>  Lights over the sea my path,\
 > While my smoking plumes taint with Aetna's fumes\
-> The Simoom with its withering wrath.
+>  The Simoom with its withering wrath.
 >
 > And the rush of my flight, in the dead of night,\
-> Thro' Arabia's heated air,\
+>  Thro' Arabia's heated air,\
 > O'erwhelms in one grave the tyrant and slave,\
-> And the Moslem at his prayer.
+>  And the Moslem at his prayer.
 >
 > In my homeward rush a village I crush\
-> With an avalanche of snow;\
+>  With an avalanche of snow;\
 > I hurl it down from its rocky throne\
-> To the ravenous gorge below.
+>  To the ravenous gorge below.
 >
 > And a sparkling train of fiery rain\
-> From the shaken stars I cast;\
+>  From the shaken stars I cast;\
 > And the meteor's glare through the troubled air\
-> Tells where my wing hath past.
+>  Tells where my wing hath past.
 >
 > To the North away, ere yet it be day!\
-> For there is the home that I love:\
+>  For there is the home that I love:\
 > I lay me to sleep in a cave of the deep,\
-> With the war of the waves above!
+>  With the war of the waves above!
+:::
 
 One other poem found in this manuscript book gave him his first opportunity in publication. It is in blank verse and called *David*. Considerably improved it appeared, unsigned, in the *Congregational Magazine* for January 1846. It is above the quality of other verse in that journal, though it shows little sign of its writer's subsequent power.
 
@@ -1017,83 +1029,91 @@ So distinctly does this poem belong to the final year at King's College that som
 
 Quite boy-like he opens with regret, almost shame, that he cannot love the cold saintly heaven proclaimed in pulpit and hymns, though he tries so very hard.
 
+::: {.verse}
 > I do not care for singing psalms;\
-> I tire of good men's talk;\
+>  I tire of good men's talk;\
 > To me there is no joy in palms\
-> Or white robed, solemn walk.
+>  Or white robed, solemn walk.
 >
 > I love to hear the wild winds meet,\
-> The wild old winds at night;\
+>  The wild old winds at night;\
 > To watch the star-light flash and beat,\
-> To wait the thunder-light.
+>  To wait the thunder-light.
 >
 > I love all tales of valiant men,\
-> Of women good and fair;\
+>  Of women good and fair;\
 > If I were rich and strong, ah! then\
-> I would do something rare.\
+>  I would do something rare.\
 > \* \* \* \*\
 > For as a bird against the pane,\
-> I strike, deceived sore;\
+>  I strike, deceived sore;\
 > I know no reason, yet remain\
-> Outside it as before.\
+>  Outside it as before.\
 > \* \* \* \*\
 > I sit and gaze from window high\
-> Upon the noisy street:\
+>  Upon the noisy street:\
 > No part in this great coil have I,\
-> No fate to go and meet.
+>  No fate to go and meet.
 >
 > My books long days have untouched lain;\
-> The lecture hour is slow;\
+>  The lecture hour is slow;\
 > Far other thoughts go through my brain,\
-> Than those gowned bosoms know.
+>  Than those gowned bosoms know.
 >
 > \* \* \* \* \*
 >
 > Old books, new facts, they preach aloud—\
-> Their tones like wisdom fall:\
+>  Their tones like wisdom fall:\
 > I see a face amid the crowd\
-> Whose smile were worth them all.
+>  Whose smile were worth them all.
+:::
 
 Then comes conviction as to the validity of his own revolt, while yet imprisoned for it:
 
+::: {.verse}
 > It is not fear of broken laws,\
-> Or judge's damning word;\
+>  Or judge's damning word;\
 > It is a lonely pain, because\
-> I call and am not heard!
+>  I call and am not heard!
+:::
 
 Then at last, when the longing of his heart after God—whose love and beauty the learned dared hardly believe in—is in a measure answered, he rises again in protest, as in Robert Falconer's memorable speech to his horrified grandmother, and refuses God's love if he is singled out from the many:
 
+::: {.verse}
 > Nor claim I thus a place above\
-> Thy table's very foot;\
+>  Thy table's very foot;\
 > 'Tis only that I love no love\
-> That springs not from the root;
+>  That springs not from the root;
 >
 > That gives me not my being's claim;\
-> That says not *child* to me;\
+>  That says not *child* to me;\
 > That calls not all men by the name\
-> Of children to His knee.
+>  Of children to His knee.
+:::
 
 Then once more from this universality of God's love, the youth protests that he cannot live without the direct personal tenderness of his creator:
 
+::: {.verse}
 > No; thou must be a God to me,\
-> As if I stood alone;\
+>  As if I stood alone;\
 > I such a perfect child to thee\
-> As if thou hadst but one.
+>  As if thou hadst but one.
 >
 > \* \* \* \* \*
 >
 > My story, too, thou knowest, God,\
-> Is different from the rest;\
+>  Is different from the rest;\
 > Thou knowest—none but thee—the load\
-> With which my heart is pressed.
+>  With which my heart is pressed.
+:::
 
 And the whole argument ends with an appeal that gives us clue to the writer's mission, whether imaginative, or critical, or didactic:
 
 ::: {.verse}
 > My soul with truth clothe all about,\
-> And I shall question free:\
+>  And I shall question free:\
 > The man that feareth, Lord, to doubt,\
-> In that fear doubteth thee.[^fn087]
+>  In that fear doubteth thee.[^fn087]
 :::
 
 [^fn087]: This final stanza is as amended in the collected *Poetical Works*, 1893.
@@ -1148,12 +1168,12 @@ As an indication of his dawning happiness and of his invariable industry, whethe
 
 I would like to quote many of my mother's letters written in these early days. But they are very ordinary—like primroses and hedge-roses and shy violets and quiet pools of blue-bells—just ordinary. We have all memories, besides some gift of imagination. So I will, for the most part, leave them where they lie. But here is one of the many preserved by my father, dated July 20, 1846, showing in what manner he would write to his "Cousin Louisa," and how her doings and well-being had become so important to him. Moreover, it bears upon future events in a way that will become obvious. He is urging her not to lose interest in her scrap-book and sends her a poem which he had already written; "I am not sure if I have given it to Helen, but I intended doing so." They are, by the way, better than anything he ever did for that cousin so far as records go; they are not to be found in her book:
 
-> The mysterious night,\
-> When but a tip of the low hornéd moon\
+>          The mysterious night,\
+>  When but a tip of the low hornéd moon\
 > Looks o'er the crest of a peaked cloudy height,\
-> Edging it with a glory—fading soon:\
+>  Edging it with a glory—fading soon:\
 > A few pale stars are through the cloud-rifts strewn,\
-> And the low wind is running to and fro,\
+>  And the low wind is running to and fro,\
 > Like a forsaken child, that knows not where to go.
 >
 > O to have the silence of such a night round me once more!
@@ -1166,27 +1186,29 @@ A comment written by Louisa Powell at the foot of this letter brings her close t
 
 Among the many scraps of verse, published or not, scattered through my father's promiscuous manuscripts, I find these lines without emendation and with their date subscribed:
 
+::: {.verse}
 > Time dieth ever,\
-> Is ever born;\
+>  Is ever born;\
 > On the footsteps of night\
-> So treadeth the morn—
+>  So treadeth the morn—
 >
 > Shadow and brightness,\
-> Death and birth,\
+>  Death and birth,\
 > Chasing each other\
-> O'er the round earth.
+>  O'er the round earth.
 >
 > But the Spirit of Time\
-> From his tomb is springing.\
+>  From his tomb is springing.\
 > The dust of the world\
-> From his pinions flinging.
+>  From his pinions flinging.
 >
 > Ever renewing\
-> His glorious youth,\
+>  His glorious youth,\
 > Scattering around him\
-> The dew of truth.
+>  The dew of truth.
 >
 > *January* 1847.
+:::
 
 ### CHAPTER II. THE FAMILY OF JAMES POWELL
 
@@ -1194,13 +1216,13 @@ SOMETHING must be told of the English household into which George MacDonald was 
 
 [^fn091]: She prefaces her reminiscences with the "Spring Song" of her subject:
 
-    "Days of old,\
+     "Days of old,\
     Ye are not dead, though gone from me;\
-    Ye are not cold,\
+     Ye are not cold,\
     But like the summer-birds fled o'er some sea.
 
     "The sun brings back the swallows fast\
-    O'er the sea;\
+       O'er the sea;\
     When he cometh at the last,\
     The days of old come back to me."
 
@@ -1232,23 +1254,26 @@ These two elder sisters, much, it may be safely presumed, as they admired George
 
 Louisa was the smallest of the family, slim and perfectly proportioned. Indeed, I think she was well aware of her pretty figure. My sisters assure me she never wore stays; yet I find an envelope containing five specimens of doggerel verse, written by her brothers and sisters in gentle ridicule of her small waist. Here is her eldest sister's:
 
+::: {.verse}
 > List ye who would a marvel hear,\
-> Whilst I a story tell;\
+>  Whilst I a story tell;\
 > Come look upon this waist so dear,\
-> And mark this wonder well.
+>  And mark this wonder well.
 >
 > A little waist it always was,\
-> A man might well it span;\
+>  A man might well it span;\
 > But now 'tis smaller than it was:\
-> A child I'm sure now can!
+>  A child I'm sure now can!
 >
 > Yet more this flesh and skin surround\
-> Than ere they did before:\
+>  Than ere they did before:\
 > Of old one heart alone was found\
-> Now two are there—Oh, Lor!
+>  Now two are there—Oh, Lor!
+:::
 
 Another seems to match the handwriting of Miss Phœbe:
 
+::: {.verse}
 > You know that our Lou has grown graceful and slender;\
 > Like the breeze on the aspen, a zephyr may bend her!\
 > Is it squeezing and pulling, and tugging and pressing\
@@ -1257,6 +1282,7 @@ Another seems to match the handwriting of Miss Phœbe:
 > Why a finger and thumb her waist may span well:\
 > She has lost her large heart, and there's nothing within\
 > But back-bone and ribs, nerves, muscle and skin.
+:::
 
 The other specimens hardly reach the same literary excellence, though two seem to be Angela's and Carrie's. They are dated May 27, 1850, a month before Mrs. James Powell's death and ten months before my father and mother were married.
 
@@ -1383,6 +1409,7 @@ He had been for the last year supported in his difficulties by the hope of visit
 
 Moreover, he was pining for his home, the winds of its hills, the rush of its rivers, the touch of its many dear belongings; but, far more than these, for his mother and the baby-sister he had not yet seen. So he spent the summer of 1848 at home. Consequently we have no letters between him and his father concerning his outlook and duties, and no words as to how the fresh expenses for classes and sustenance were to be met—expenses that, modest as they were, must have looked heavy in comparison with Aberdeen. Certain it is that this holiday was one of extraordinary joy—not only to himself but to those he loved. For that faculty of subconscious personal appeal, to which I have referred, and which inevitably met always with its corresponding response, made the family life a close bondage of interplaying joy, worship and service. Even when the sons had reached independence, they would ask their father's sanction for their doings.
 
+::: {.verse}
 > With simple gladness met him on the road\
 > His gray-haired father—elder brother now.\
 > Few words were spoken, little welcome said,\
@@ -1395,6 +1422,7 @@ Moreover, he was pining for his home, the winds of its hills, the rush of its ri
 > He led him to the house, . . .\
 > Set him beside the fire in the old place,\
 > And heaped the table with best country-fare.[^fn099]
+:::
 
 [^fn099]: A custom absolutely characteristic of Scotland, and not least in the poorest Highland home. ("A Hidden Life," *Poetical Works*, vol. 1, p. 146.)
 
@@ -1427,7 +1455,7 @@ My friend, the Rev. Charles Green, a fellow student of my father, and now in his
 
 [^fn102]: Mr. Green points out that of that meeting the two chief speakers ultimately separated from the Nonconformists, he himself taking Holy Orders, and my father becoming a lay member of the Church of England. The year my father left Highbury, the College was transferred to its new home and became the New College at Belsize Park. But it was no longer residential, being more on the plan of the Divinity Halls in Scotland. Mr. Green spent his second two years in the new building. He tells me that during his time some students were expelled, because they could not accept "verbal inspiration." One student, Arthur M. Francis, who subsequently married my Aunt Angela, was urged by Mr. Godwin to relinquish all idea of the ministry because of his free and fearless views, and his advice was adopted. One of those expelled was Hale White, better known as Mark Rutherford, the father of my friend Sir W. Hale-White, the distinguished physician.
 
-> It is on record also that once George MacDonald introduced a discussion on Ghosts.[^fn103] Occasionally, braving Professor Godwin's openly expressed disapproval, he would persuade one or another student to accompany him to lectures at the Marylebone Institute by A. J. Scott, later the Principal of Owens College, and my father's most steadfast friend. But few were well enough educated to appreciate that mighty intellect, most having been engaged in some secular work before entering the College. So my father's friends were few. Among them James Matheson[^fn104] stands out conspicuously, excepting whom, together with Charles Green, Hardwicke Smith, the writer, and Robert Troup, not many were of any intellectual distinction. George MacDonald was senior to most of them. With a University degree and his three years' experience of teaching, he was so much above his fellow students that his volunteered help—to dull students, or in the Chemistry class he instituted—was much appreciated.
+It is on record also that once George MacDonald introduced a discussion on Ghosts.[^fn103] Occasionally, braving Professor Godwin's openly expressed disapproval, he would persuade one or another student to accompany him to lectures at the Marylebone Institute by A. J. Scott, later the Principal of Owens College, and my father's most steadfast friend. But few were well enough educated to appreciate that mighty intellect, most having been engaged in some secular work before entering the College. So my father's friends were few. Among them James Matheson[^fn104] stands out conspicuously, excepting whom, together with Charles Green, Hardwicke Smith, the writer, and Robert Troup, not many were of any intellectual distinction. George MacDonald was senior to most of them. With a University degree and his three years' experience of teaching, he was so much above his fellow students that his volunteered help—to dull students, or in the Chemistry class he instituted—was much appreciated.
 
 [^fn103]: On which subject perhaps his views did not much change in later years. Reading such a fearsome story as that in chapter xiii (vol. i), of *Castle Warlock* (1882), one cannot restrain the conviction that at least in some one chamber—perhaps an oubliette—of his Castle of Imagination, he did firmly believe in ghosts and ghostly re-visitations of earth. But in chapter x of the same volume the subject is rationally discussed, and we are reminded that "the roots of the seen remain unseen."
 
@@ -1504,23 +1532,24 @@ The letter is full of the domestic details so dear when related by the man she l
 > [Nähe der Geliebten]{.smallcaps}.
 >
 > I think of thee when of the sun the shimmer\
-> From the sea streams;\
+>     From the sea streams;\
 > I think of thee when of the Moon the glimmer\
-> From deep wells beams.
+>     From deep wells beams.
 >
 > I see thee, when upon the far Way's Ridge\
-> The Dust-cloud wakes;\
+>     The Dust-cloud wakes;\
 > In the deep Night, when on the narrow Bridge\
-> The Wanderer quakes.
+>     The Wanderer quakes.
 >
 > I hear thee there, when with a rushing low\
-> Falleth the Wave,\
+>     Falleth the Wave,\
 > In the still Thicket loitering oft I go\
-> Quiet as the grave.\
+>     Quiet as the grave.
+>
 > I am with thee, and tho' thou art so far,\
-> Yet thou art near!\
+>     Yet thou art near!\
 > The Sun doth sink, soon lighteth me each Star—\
-> Oh! wert thou here!
+>     Oh! wert thou here!
 >
 > What a strange picture of Turner's I saw yesterday at the Exhibition. A Rainbow over a stormy sea, ships far and near, boats and a buoy. I could make nothing of it at first. Only by degrees I awoke to the Truth and wonder of it. I lost much enjoyment, however, by going without any optical assistance.[^fn107]
 
@@ -1591,9 +1620,7 @@ ON his return from Cork, George MacDonald settled down to his studies again at H
 
 My Uncle Charles, now a partner in business with a friend, and a deacon in a fashionable Manchester church, was just married and wrote that with his influence George ought to get the post of assistant to Dr. Halley, its minister: he even promises a salary of not less than £200 a year. But Manchester failed to tempt the young minister, and Louisa was not attracted to the great Cottonopolis. Moreover, I gather, my Uncle Charles's optimism and love for playing the patron were already understood and the offer was hardly even weighed.
 
-::: {.center}
 There were inevitably disappointments to face.
-:::
 
 ::: {.center}
 *G.M.D. to his Father*.
@@ -1770,7 +1797,9 @@ George MacDonald himself, it appears, had no strong feeling as to the necessity 
 
 ### CHAPTER II. MARRIAGE
 
-BUT a catastrophe was awaiting all these plannings. Miss Louisa was hoping she would be allowed to attend the ordination. But a long-promised visit to her aunts at Leamington stood in the way. She had a warm affection for them and visiting would be more difficult after her marriage. She feared her father, owing to expense, would bid her choose one or the other. Already he was doing much for the young couple and would soon be going to Arundel to inspect a house, and, if approved, to furnish it for them. Incidentally, in relating these points, she tells of her birthday on November 5th and her many presents—as, for instance, the tea-caddy given by her father: the loveliest I ever saw. I know it will just suit you—it is so neat and elegant-shaped, with a likeness of York Minster at the top done in that coloured mother of pearl. All the others were housekeepingish except the preciousest which Annie has given me [a chain knitted of her betrothed's hair]. You are in part round my neck now, my dearest. . . . Helen has behaved very strangely about a present she bought me. I am so sorry, for it has spoilt our comfortableness.
+BUT a catastrophe was awaiting all these plannings. Miss Louisa was hoping she would be allowed to attend the ordination. But a long-promised visit to her aunts at Leamington stood in the way. She had a warm affection for them and visiting would be more difficult after her marriage. She feared her father, owing to expense, would bid her choose one or the other. Already he was doing much for the young couple and would soon be going to Arundel to inspect a house, and, if approved, to furnish it for them. Incidentally, in relating these points, she tells of her birthday on November 5th and her many presents—as, for instance, the tea-caddy given by her father:
+
+> the loveliest I ever saw. I know it will just suit you—it is so neat and elegant-shaped, with a likeness of York Minster at the top done in that coloured mother of pearl. All the others were housekeepingish except the preciousest which Annie has given me [a chain knitted of her betrothed's hair]. You are in part round my neck now, my dearest. . . . Helen has behaved very strangely about a present she bought me. I am so sorry, for it has spoilt our comfortableness.
 
 My father's birthday present had been Tennyson's *In Memoriam*, copied out in his exquisite penmanship.
 
@@ -1919,6 +1948,7 @@ My father's wedding present to my mother was the following poem—so strange and
 
 [^fn126]: *Poetical Works*, vol. i, p. 79.
 
+::: {.verse}
 > Love me, beloved; for thou mayest lie\
 > Dead in my sight, 'neath the same blue sky;\
 > Love me, O love me, and let me know\
@@ -1980,6 +2010,7 @@ My father's wedding present to my mother was the following poem—so strange and
 > Meet the truest love that from mine can flow.\
 > Pray God, beloved, for thee and me,\
 > That our souls may be wedded eternally.
+:::
 
 ### CHAPTER III. THE PASTOR
 
@@ -2029,7 +2060,9 @@ In June 1851 Mr. Godwin came down for the ordination. Mrs. George MacDonald's si
 
 > John and Alec are greatly delighted with Arundel and with the *minister's wife* thereof. I am happy to think you have been so fortunate, and I pray God you may appreciate at all times the blessing. . . .
 
-Then my father and mother began an even more strenuous life. They had frequent visits from friends, particularly my mother's sisters, and Greville Matheson. But my father was still much of an invalid; the notoriously relaxing climate of Arundel probably helped him not at all. Nor is his father altogether happy about him, but writes urging him to give over the fruitless game of poetry, and apply yourself to the preaching of the Gospel and the instruction of your people. A nervous temperament and a poetical imagination are too much for a frail clay tabernacle, as witness your hypochondriac Cowper and many such like.[^fn130]
+Then my father and mother began an even more strenuous life. They had frequent visits from friends, particularly my mother's sisters, and Greville Matheson. But my father was still much of an invalid; the notoriously relaxing climate of Arundel probably helped him not at all. Nor is his father altogether happy about him, but writes urging him to
+
+> give over the fruitless game of poetry, and apply yourself to the preaching of the Gospel and the instruction of your people. A nervous temperament and a poetical imagination are too much for a frail clay tabernacle, as witness your hypochondriac Cowper and many such like.[^fn130]
 
 [^fn130]: But a little later he writes jocularly to my mother on the same topic:
 
@@ -2079,6 +2112,7 @@ John had just obtained a good post in a boys' school near Sheffield. He "was a b
 
 The following poem, written to his brother George on this his twenty-first birthday, must be partly quoted for its intrinsic beauty and poetic promise as well as for the clue it gives to its writer's temperament. My father had written nothing so notable at this age. John Hill MacDonald also figures as Eric Ericsen in *Robert Falconer*, where its author gives some of his brother's verses; and many more in *A Threefold Cord*.
 
+::: {.verse}
 > [Twenty-One]{.smallcaps}.
 >
 > Alas the day! and so I rise a man\
@@ -2090,6 +2124,7 @@ The following poem, written to his brother George on this his twenty-first birth
 > And all the past far-stretching, crowding in\
 > Upon me, from passionate noon to unremember'd dawn.[^fn134]\
 > But just a man!
+:::
 
 [^fn134]: This recalls four lines in my father's *A Prayer for the Past*:\
     "All the dead years garnered lie\
@@ -2098,7 +2133,8 @@ The following poem, written to his brother George on this his twenty-first birth
     And show the shining whole."\
     (*Poetical Works*, vol. i, p. 283.)
 
-> Above me, many-voiced,\
+::: {.verse}
+>         Above me, many-voiced,\
 > I hear the murmurous rushing of the years;\
 > And before me rise dim phantoms—fears, hopes,\
 > Joys, sorrows, shadowy faces, vanished forms,\
@@ -2142,6 +2178,7 @@ The following poem, written to his brother George on this his twenty-first birth
 > \* \* \* \* \*
 >
 > *October* 1851.
+:::
 
 My uncle was tall and wiry, over six feet indeed, with very slender limbs, long hands and feet. The first look of his face was that of an eagle, his nose large and fine. His forehead, if anything, was higher than my father's and with that same slight backward slope so often seen in men of poetic imaginative power. He was very absent-minded. My step-grandmother would tell how once as a small boy, when they were seated at table and a knock came at the front door, he was bidden go see who was there. He left the room and soon came back, seated himself at the table and said nothing. "Who was it, Johnnie?" asked his step-mother. "Oh, I forgot," he said; "I—I—knocked on the door—and—and I forgot!" He would not have been surprised, I imagine, if someone on the outside had opened the door to his knocking and led him away into fairyland. His hair was copper coloured, his eyes were blue, and he was much freckled. The lower part of his face was certainly too small in proportion, but though his upper lip was short, the curves of his mouth "gave an impression of sweetness and strength that robbed the disproportion of any suggestion of weakness."
 
@@ -2366,7 +2403,9 @@ Again she writes a chatting letter about the maid's iniquitous flirtations, sayi
 
 All the pastoral gossip must be told in the letters. Old Rogers comes in his smock with a gift of golden gooseberries from his garden, and has given to him the remains of the cold mutton, which, having cleaned it to the bone, he pockets, saying that "the missus will get summut out of he yet."
 
-Little Mary Ann, whoever she may be, brings a present of home-brewed beer, "very strong and good for nursing." She was looking out of my bedroom window and exclaimed, "O, what a beautiful garden!" Whereupon I gave her plenty of carnations and went into the garden to get her some jasmine, roses, &c., which delighted her immensely. She kept saying, "I shan't know what to do with myself if I have such a lot of flowers! Oh what will my mother say to such a beautiful nosegay!"
+Little Mary Ann, whoever she may be, brings a present of home-brewed beer,
+
+> "very strong and good for nursing." She was looking out of my bedroom window and exclaimed, "O, what a beautiful garden!" Whereupon I gave her plenty of carnations and went into the garden to get her some jasmine, roses, &c., which delighted her immensely. She kept saying, "I shan't know what to do with myself if I have such a lot of flowers! Oh what will my mother say to such a beautiful nosegay!"
 
 Then comes Mr. Bull. He called to tell her how sorry he was not to get his way at the meeting.
 
@@ -2417,7 +2456,7 @@ Yet Mr. Godwin must have greatly respected this pupil of his before he could con
 >
 > . . . Mr. Godwin says I want a place with a number of young men. He says they can't understand me in Arundel; but I know that *some* of all classes *do* understand me, and I am happy not to be understood by those that do not understand. . . . Some say I talk foolishness, others go away with their hearts burning within them. May God fashion me after *His* liking. . . .
 >
-> Whether I shall go at once to Manchester and preach where-ever I have an opportunity, remains not yet decided. I should be glad to rest, and preach nowhere for a month. . . .
+> Whether I shall go at once to Manchester and preach wherever I have an opportunity, remains not yet decided. I should be glad to rest, and preach nowhere for a month. . . .
 >
 > I can hardly say I have any fear, and but very little anxiety about the future.[^fn151] Does not Jesus say, Consider the lilies? We have only to do our work. If we could be forgotten, all Nature would go to wrack. . . . Jesus lived a grand, simple life in poverty and love. . . . His spirit is working in the earth—and in my heart too, I trust. But no man can speak the truth in a time of insincerity—like this and like most times—and tell people to their face that they cannot serve God and Mammon, without making foes. . . .
 
@@ -2532,49 +2571,49 @@ Along with this I give one to my mother written soon after a little bronchitic a
 > [A Mother's Hymn]{.smallcaps}.
 >
 > My child is lying on my knees;\
-> The signs of Heaven she reads:\
+>  The signs of Heaven she reads:\
 > My face is all the Heaven she sees,\
-> Is all the Heaven she needs.
+>  Is all the Heaven she needs.
 >
 > And she is well, yea bathed in bliss,\
-> If Heaven lies in my face;\
+>  If Heaven lies in my face;\
 > Behind it all is tenderness\
-> And truthfulness and grace.
+>  And truthfulness and grace.
 >
 > I mean her well so earnestly;\
-> Without a questioning,\
+>  Without a questioning,\
 > 'Twere little to let life go by\
-> To her a truth to bring.
+>  To her a truth to bring.
 >
 > I also am a child, and I\
-> Am ignorant and weak;\
+>  Am ignorant and weak;\
 > I gaze upon the starry sky\
-> And then I must not speak.
+>  And then I must not speak.
 >
 > For all behind the starry sky,\
-> Behind the world so broad,\
+>  Behind the world so broad,\
 > Behind men's hearts and souls doth lie\
-> The Infinite of God.
+>  The Infinite of God.
 >
 > If I, so often full of doubt,\
-> So true to her can be,\
+>  So true to her can be,\
 > Thou who dost see all round about,\
-> Art very true to me.
+>  Art very true to me.
 >
 > If I am low and sinful, bring\
-> More love where need is rife;\
+>  More love where need is rife;\
 > *Thou* knowest what an awful thing\
-> It is to be a Life.
+>  It is to be a Life.
 >
 > Hast thou not wisdom to enwrap\
-> My waywardness around,\
+>  My waywardness around,\
 > And hold me quietly on the lap\
-> Of love without a bound?
+>  Of love without a bound?
 >
 > And so I sit in thy wide space\
-> My child upon my knee:\
+>  My child upon my knee:\
 > She looketh up into my face,\
-> As I look up to Thee.
+>  As I look up to Thee.
 >
 > L\. P. McD., G. McD.[^fn157]
 
@@ -3137,20 +3176,22 @@ On the 23rd my mother writes reminding him it is Mary's birthday. She is two. "D
 
 So he wrote these verses about the little Elfie:
 
+::: {.verse}
 > I have an elfish maiden child;\
-> She is not two years old;\
+>  She is not two years old;\
 > Through windy locks her eyes gleam wild,\
-> With glances shy and bold.
+>  With glances shy and bold.
 >
 > Like little imps, her tiny hands,\
-> Dart out and push and take;\
+>  Dart out and push and take;\
 > Chide her—a trembling thing she stands\
-> And like two leaves they shake.
+>  And like two leaves they shake.
 >
 > But to her mind, a minute gone\
-> Is like a year ago;\
+>  Is like a year ago;\
 > So when you lift your eyes anon,\
-> They're at it, to and fro.[^fn188]
+>  They're at it, to and fro.[^fn188]
+:::
 
 [^fn188]: *Poems*, 1857, "Little Elfie."
 
@@ -3304,8 +3345,8 @@ George MacDonald at last had a pulpit offered him where he could preach freely. 
 > . . . My objection is simply that I do not think one-third—perhaps one-tenth of it is prayer at all. If your experience leads you to *believe* that there is more praise or *speaking* to God in these prayers than a dreary recurrence of vain repetitions in the form and in the name of prayer, my experience does not. There may be times when such assemblies are very suitable; but my impression is that there would be perhaps more real prayer if there were less public praying. But more knowledge *may* lead to a modification of my opinion.
 >
 > I am glad to tell you that I was unanimously invited last Sunday by a company of 70 seat-holders to preach to them. I agreed to do so for a year to see how it will do. I was never treated with so much respect. They say: "Speak out; tell us what you think; no one will interfere with you; that desk is yours." And all that the chapel raises, which will not probably exceed £100 and may be less, will be mine. . . . Indeed they give me all the liberty I could wish; nor have I ever seen such promise of generous faith in a spiritual teacher before. . . . I mean to have a week-evening for religious help to my friends here, either at the Schoolroom or in this house. I am gradually becoming known in Manchester, but I have not much to do that brings in money. Only when one thing is taken away, another comes—from God I think and hope. . . .
->
-> On August 24th Bella died.
+
+On August 24th Bella died.
 
 ::: {.center}
 *G.M.D. to his Stepmother*.
@@ -3436,11 +3477,13 @@ IN spite of George MacDonald's protestations of recovery, it is not difficult to
 
 With his hopes of providing for his family and of holding together his two sets of disciples—at Renshaw Street, the intellectual, and at Bolton, the working folk—fallen into chaos, it is small wonder if now some lowness of spirits should assail him. But nothing ever quenches his optimism:
 
+::: {.verse}
 > My harvest withers. Health, my means to live—\
 > All things seem rushing straight into the dark.\
 > But the dark still is God. . . .\
 > . . . Am I not a spark\
 > Of him who is the light?[^fn197]
+:::
 
 [^fn197]: *Diary of an Old Soul*, January 15th.
 
@@ -3514,14 +3557,14 @@ LADY BYRON in advocating Algiers for the winter seems to have realized that for 
     "To A. I. N. B.
 
     "They followed hard, for riches' sake,\
-    The searching men of old,\
+      The searching men of old,\
     After the secret that would make\
-    The meaner metals gold.
+      The meaner metals gold.
 
     "A nobler alchymy is thine,\
-    O lady born to bless;\
+      O lady born to bless;\
     Gold in thy hand becomes divine—\
-    Grows truth and tenderness."
+      Grows truth and tenderness."
 
 The journey was at last accomplished in spite of delays due to bitter weather and mistakes, besides an attack of bronchitis which kept them a week at Valence. It was full of interest, although as specimens of George MacDonald's descriptive powers we shall prefer his letters from Algiers:
 
@@ -3628,12 +3671,14 @@ On his return to London my father at last met Lady Byron; and one may presume sh
 
 The closing lines of the dedication must be quoted here:
 
-> Thou hast been faithful to my highest need;\
+::: {.verse}
+>  Thou hast been faithful to my highest need;\
 > And I, thy debtor, ever, evermore,\
 > Shall never feel the grateful burden sore.\
-> Yet most I thank thee, not for any deed,\
-> But for the sense thy living self did breed\
+>  Yet most I thank thee, not for any deed,\
+>  But for the sense thy living self did breed\
 > That Fatherhood is at the great world's core.
+:::
 
 If in *Within and Without* we have some reminders of his youth's passionate immaturity, of a spiritual gloom contrasting strangely with the songs and sonnets that flash out like stars for an enduring glory, perfect in form and clarity of utterance, this new volume was of the day-spring purely.
 
@@ -3659,20 +3704,22 @@ Or again, as expression of the inevitable mutual dependence and co-operation of 
 
 The collection brings assurance of the writer's lyric power in expressing the deep truth in common things. Nothing more simple has he ever written than *Better Things*, of which I quote but three verses:
 
+::: {.verse}
 > Better to love than be beloved,\
-> Though lonely all the day;\
+>  Though lonely all the day;\
 > Better the fountain in the heart,\
-> Than the fountain by the way.
+>  Than the fountain by the way.
 >
 > Better than thrill a listening crowd,\
-> Sit at a wise man's feet;\
+>  Sit at a wise man's feet;\
 > But better teach a child, than toil\
-> To make thyself complete.
+>  To make thyself complete.
 >
 > Better a death when work is done,\
-> Than earth's most favoured birth;\
+>  Than earth's most favoured birth;\
 > Better a child in God's great house,\
-> Than the King of all the earth.[^fn207]
+>  Than the King of all the earth.[^fn207]
+:::
 
 [^fn207]: It is interesting to compare two of these selected verses with their changes in the *Poetical Works* (vol. i, p. 408).
 
@@ -3856,12 +3903,12 @@ And out of all the letters written to his father by George MacDonald from his te
 Either my father or my Uncle Charles must have gone with my Uncle John to Huntly, where he arrived safely, and died on July 7th, aged twenty-eight.
 
 ::: {.verse}
-> In the hush of noon he died,\
+>       In the hush of noon he died,\
 > The sun shone on—why should he not shine on?\
 > Glad summer noises rose from all the land;\
 > The love of God lay warm on hill and plain;\
 > 'Tis well to die in summer.\
-> When the breath,\
+>             When the breath,\
 > After a hopeless pause, returned no more,\
 > The father fell upon his knees, and said:\
 > "O God, I thank thee; it is over now!\
@@ -4657,7 +4704,7 @@ Generally, testimonials are worth little more than their face-value, viz. that o
 > Ever your affectionate Friend,\
 > [J. Ruskin]{.smallcaps}.
 >
-> [Testimonial from John Ruskin, Esq.]{.smallcaps}, M.A., [Author of]{.smallcaps} *Modern Painters*, [etc., Etc]{.smallcaps}.
+> [Testimonial from John Ruskin, Esq.]{.smallcaps}, M.A., [Author of]{.smallcaps} *Modern Painters*, [etc., etc.]{.smallcaps}
 >
 > [My dear MacDonald]{.smallcaps},
 >
@@ -4988,7 +5035,9 @@ And now is the time for recording one of those quiet gifts from above, of which 
 
 [^fn295]: How little printers' or publishers' readers could be relied upon for this is illustrated by a curious incident. The cheap edition of *David Elginbrod* was in the press. In the great demands upon its author, he had just decided to trust the printers without himself reading the proofs, when, taking up a galley-proof, he lit on an interpolation directly contradicting the sentence preceding it. Angry enough, he went straight to the printers and tackled the guilty compositor. It transpired that the publishers, having no copy of the first edition left on their shelves, had secured one from Mudie's, and that some stupid reader had pencilled an objectionable remark in the margin, which the compositor in perfect innocence had incorporated with the text!
 
-In 1875, the small adjoining house, River Villa, was thrown into The Retreat. Besides giving us more room for ourselves, it enabled Miss Jane and Miss Anne Cobden (afterwards Mrs. Fisher Unwin and Mrs. Cobden-Sanderson), daughters of Richard Cobden, to join our house-party; and great was our privilege. Mrs. Cobden-Sanderson writes most truly that the life there was full of excitement and interest. Meals were erratic; but no one complained, for self-forgetfulness was the rule of the house. The belief in Divine Guidance carried us over the difficulties. *God mends all* was our faith.[^fn296] . . . With the MacDonalds' departure after eight years' residence there the days of Christian Socialism came to an end at Hammersmith, to be succeeded for a time in the same house by the more strenuous days of Marxian Socialism.
+In 1875, the small adjoining house, River Villa, was thrown into The Retreat. Besides giving us more room for ourselves, it enabled Miss Jane and Miss Anne Cobden (afterwards Mrs. Fisher Unwin and Mrs. Cobden-Sanderson), daughters of Richard Cobden, to join our house-party; and great was our privilege. Mrs. Cobden-Sanderson writes most truly that the life there was
+
+> full of excitement and interest. Meals were erratic; but no one complained, for self-forgetfulness was the rule of the house. The belief in Divine Guidance carried us over the difficulties. *God mends all* was our faith.[^fn296] . . . With the MacDonalds' departure after eight years' residence there the days of Christian Socialism came to an end at Hammersmith, to be succeeded for a time in the same house by the more strenuous days of Marxian Socialism.
 
 [^fn296]: An anagram on the name *George MacDonald* reads: "*Corage; God mend al!*", my father adopting it as a family motto.
 
@@ -5003,9 +5052,9 @@ Consistently with my feeling that no man's portrait can be faithfully presented 
 My father's eczema, a life-long trouble, led to his trying a course of treatment at the Ilkley Hydropathic, but with little benefit. Even during the "cure" he could not rest, but must be giving big talks in little chapels, and little talks to fellow patients. Writing home he sends a message to Mary, now nearly sixteen, and having her doubts and despondencies, bright blackbird though she was. Her father writes to my mother:
 
 > Give my love to Elfie and tell her that she is spoiling God's spring if she is one bit more gloomy than she can help with all her might.
->
-> Again to his Elfie herself:
->
+
+Again to his Elfie herself:
+
 > Where we are so often wrong is in letting the dull weather overcloud the fine. Until we are able to look up to God with as much peace and contentment in the gloomy mood as in the glad, although of course not with half the delight—perhaps with none of it—we are not in a downright *sensible* state. For why should we not be able to go on without feeling all right for a while, as long as he is, and we are his. Half ways won't do in anything. . . .
 
 The proposal to take my mother to Switzerland in the summer came very near fruition, and the cost would not now stand in the way. But an invitation came for my father to join a yachting trip, which would be a more bracing and restful holiday, and quite after his heart. My mother could not share it, of course, but she insisted upon his going. The yacht was *The Blue Bell*, schooner-rigged, of 120 tons, with a crew of fourteen men, and luxuriously appointed. It was owned by John Stevenson, a Glasgow merchant, and cousin of Alex Stevenson of Newcastle, and was bound for Norway.[^fn297]
@@ -5117,9 +5166,9 @@ To this place belongs one verse of the manuscript of "A Thanksgiving for F. D. M
 
 ::: {.verse}
 > He taught that hell itself is yet within\
-> The confines of thy kingdom; and its fires\
+>  The confines of thy kingdom; and its fires\
 > The endless conflict of thy love with sin,\
-> That even by horror works its pure desires.
+>  That even by horror works its pure desires.
 :::
 
 The following letter gives us familiar touch with the great teacher, showing his belief in my father, and his characteristic humility. He is suggesting collaboration in a devotional work. The letter is undated. It probably belongs to the later sixties, while Professor Maurice was every Sunday bringing together at Vere Street a handful of fine intellects and devoted followers. The suggestion must have given the purest joy to my parents, and was, I feel sure, eagerly responded to. But the fact that the book was never written—indeed, there is no record of its being begun—suggests that the proposal came simultaneously with the failure in Professor Maurice's health—consequent largely upon the frequent journeys between Cambridge and London—which compelled his resignation of St. Peter's in 1869.
@@ -5166,6 +5215,7 @@ All George MacDonald's writings tended in like direction, and it is precisely my
 
 To be given a future existence with no memory or touch with the old; to begin again a new life, with new labours and joys and affections, could not be a resurrection of the dead, but a new creation having no reference to the old; it would not be continuation of life, but cessation; not a new birth, but just a creation of some other soul to take some unknown place. Nothing in all my father's writings is more beautiful than his letters of consolation to friends bereft; and the dominant note of them all is insisting upon the conscious continuity of life.
 
+::: {.verse}
 > Ane by ane they gang awa';\
 > The gatherer gathers great an' sma';\
 > Ane by ane makes ane an' a'.
@@ -5177,6 +5227,7 @@ To be given a future existence with no memory or touch with the old; to begin ag
 > Whan God's hairst [*harvest*] is in or lang [*before long*]\
 > Golden-heidit, ripe, and thrang,\
 > Syne [*then*] begins a better sang.[^fn303]
+:::
 
 [^fn303]: *Alec Forbes*, vol. iii, p. 195.
 
@@ -5206,42 +5257,44 @@ I need not ask my father's forgiveness for trying to formulate his faith in the 
 
 [^fn310]: *Poetical Works*, vol. i, p. 442.
 
+::: {.verse}
 > [A Thanksgiving for F. D. Maurice]{.smallcaps}.
 >
 > Lord, for thy prophet's calm commanding voice,\
-> For his majestic innocence and truth,\
+>  For his majestic innocence and truth,\
 > For his unswerving purity of choice,\
-> For all his tender wrath and plenteous ruth;
+>  For all his tender wrath and plenteous ruth;
 >
 > For his obedient, wise, clear-listening care\
-> To hear for us what word The Word would say,\
+>  To hear for us what word The Word would say,\
 > For all the trembling fervency of prayer\
-> With which he led our souls the prayerful way;
+>  With which he led our souls the prayerful way;
 >
 > For all the heavenly glory of his face\
-> That caught the white Transfiguration's shine\
+>  That caught the white Transfiguration's shine\
 > And cast on us the reflex of thy grace—\
-> Of all thy men late left, the most divine;
+>  Of all thy men late left, the most divine;
 >
 > For all his learning, and the thought of power\
-> That seized thy one Idea everywhere,\
+>  That seized thy one Idea everywhere,\
 > Brought the eternal down into the hour,\
-> And taught the dead thy life to claim and share;
+>  And taught the dead thy life to claim and share;
 >
 > For his humility, dove-clear of guile;—\
-> The sin denouncing, he, like thy great Paul,\
+>  The sin denouncing, he, like thy great Paul,\
 > Still claimed in it the greatest share, the while\
-> Our eyes, love-sharpened, saw him best of all!
+>  Our eyes, love-sharpened, saw him best of all!
 >
 > For his high victories over sin and fear,\
-> The captive hope his words of truth set free,\
+>  The captive hope his words of truth set free,\
 > For his abiding memory, holy, dear;\
-> Last, for his death and hiding now in thee,
+>  Last, for his death and hiding now in thee,
 >
 > We praise, we magnify thee, Lord of him:\
-> Thou hast him still; he ever was thine own;\
+>  Thou hast him still; he ever was thine own;\
 > Nor shall our tears prevail the path to dim\
-> That leads where, lowly still, he haunts thy throne.
+>  That leads where, lowly still, he haunts thy throne.
+:::
 
 ## BOOK VIII. AMERICA
 
@@ -5413,7 +5466,7 @@ We reached Boston on September 30th, two days before our scheduled date, and yet
 >
 > [My dear Elfie]{.smallcaps} ([and all Angels]{.smallcaps}),
 >
-> I can hardly believe we have been here three days—it seems like nearly as many weeks. Such a sense of newness and strange-ness, clearness and brightness, all about and around us! . . . I'll try and fancy what questions you would ask me if I could get home to-night. Well, you'd want to know how I and Papa are—very well, thank you, dear; all of us flourishing apparently, both by the way we walk, talk, look, eat and sleep—though as to the latter I hope to improve in that function as we get used to not having anything substantial to eat after three o'clock, unless you call tea and thin wafer-biscuits and iced water substantialities! They are *very* charming people that we are with. You must not think they are not hospitable—quite the contrary—only they cram all their feed into two meals. Such breakfasts! and then dinner. Only we have not learnt to eat so much all at once. They have at eight o'clock breakfast fish and bird and meat and omelets and hominy or porridge and potatoes and beans and other vegetables, and four or five kinds of bread, and tea and coffee and iced water and Vichy water and wine if you like; and then a regular fruit dessert just like dinner with finger glasses and d'oyleys in due form. Mr. Fields is a polished, genial, kind, well-educated man. His wife a nature's lady—refined, delicate, largish and kind. He is, and evidently has been a lion-hunter, but it seems to me that this is because of his love of the lions more than for any reflected glory he gets by it. His autographs and letters and books, first editions, authors' own copies, presents of MS. copies, etc., etc., are really things to count oneself rich in possessing; but he only seems to rejoice in them as a schoolboy might dance with joy about his prizes for athletic sports. He is very simple-hearted and clever in his own way. He tells a story "*first-rate*," and has lots of most excellent ones to tell. . . . She is really great and no end of kind. Her mind seems *full* of beautiful and best things—verse and prose. . . . I meant to write much more to-day, but the callers and callers and callers—one after another, or rather in twos and threes after each other—have prevented me. Mr. Redpath says that Papa's popularity goes very much in strata—very much I think as it does at home. Those who care for him, care very much—others can't endure his writings. So they can't tell till they try whether he will *take*. . . . The very first person we saw in Mrs. Fields' house was Mrs. B. Stowe! It was hard lines to be introduced to her and have to shake hands with her before one had time to draw one's breath in the new country.[^fn316] However, we had to be civil and so we were. We heard her read publicly last night. . . . She is very amusing—not sweet, stern looking—not gracious, very humorous. . . .
+> I can hardly believe we have been here three days—it seems like nearly as many weeks. Such a sense of newness and strangeness, clearness and brightness, all about and around us! . . . I'll try and fancy what questions you would ask me if I could get home to-night. Well, you'd want to know how I and Papa are—very well, thank you, dear; all of us flourishing apparently, both by the way we walk, talk, look, eat and sleep—though as to the latter I hope to improve in that function as we get used to not having anything substantial to eat after three o'clock, unless you call tea and thin wafer-biscuits and iced water substantialities! They are *very* charming people that we are with. You must not think they are not hospitable—quite the contrary—only they cram all their feed into two meals. Such breakfasts! and then dinner. Only we have not learnt to eat so much all at once. They have at eight o'clock breakfast fish and bird and meat and omelets and hominy or porridge and potatoes and beans and other vegetables, and four or five kinds of bread, and tea and coffee and iced water and Vichy water and wine if you like; and then a regular fruit dessert just like dinner with finger glasses and d'oyleys in due form. Mr. Fields is a polished, genial, kind, well-educated man. His wife a nature's lady—refined, delicate, largish and kind. He is, and evidently has been a lion-hunter, but it seems to me that this is because of his love of the lions more than for any reflected glory he gets by it. His autographs and letters and books, first editions, authors' own copies, presents of MS. copies, etc., etc., are really things to count oneself rich in possessing; but he only seems to rejoice in them as a schoolboy might dance with joy about his prizes for athletic sports. He is very simple-hearted and clever in his own way. He tells a story "*first-rate*," and has lots of most excellent ones to tell. . . . She is really great and no end of kind. Her mind seems *full* of beautiful and best things—verse and prose. . . . I meant to write much more to-day, but the callers and callers and callers—one after another, or rather in twos and threes after each other—have prevented me. Mr. Redpath says that Papa's popularity goes very much in strata—very much I think as it does at home. Those who care for him, care very much—others can't endure his writings. So they can't tell till they try whether he will *take*. . . . The very first person we saw in Mrs. Fields' house was Mrs. B. Stowe! It was hard lines to be introduced to her and have to shake hands with her before one had time to draw one's breath in the new country.[^fn316] However, we had to be civil and so we were. We heard her read publicly last night. . . . She is very amusing—not sweet, stern looking—not gracious, very humorous. . . .
 
 [^fn316]: Their feelings towards her could not be quite friendly because of her book *Lady Byron Vindicated*, first published in England in 1870.
 
@@ -5544,34 +5597,34 @@ Next came two letters to my sisters from my father.
 > [A Song for Both Sides of the Atlantic]{.smallcaps}.
 >
 > Fur-footed, slow, for all thy gracious charms,\
-> We pray thee, dear December, to depart;\
+>  We pray thee, dear December, to depart;\
 > We kiss the Child thou bearest in thine arms,\
-> But all the year he dwelleth in our hearts.
+>  But all the year he dwelleth in our hearts.
 >
 > Young January, with the wrinkled face,\
-> Follow thy sisters on their starry way;\
+>  Follow thy sisters on their starry way;\
 > Sweep on, we beg thee, with thy snowy train;\
-> When next thou com'st, we'll give thee leave to stay.
+>  When next thou com'st, we'll give thee leave to stay.
 >
 > Make, February, few steps o'er the floor,\
-> Nor linger by the hearth when thou should'st cross;\
+>  Nor linger by the hearth when thou should'st cross;\
 > Haste thee, nor turn to courtesy at the door;\
-> Pass through, and make us richer by thy loss.
+>  Pass through, and make us richer by thy loss.
 >
 > Nor beat thy robes, O March, nor clutch the hair\
-> That hither, thither, all about thee flies;\
+>  That hither, thither, all about thee flies;\
 > O let thy dusty winds afar thee bear,\
-> That thy sweet sister come with smile and sighs.
+>  That thy sweet sister come with smile and sighs.
 >
 > And yet we care not whether sigh or smile\
-> Shall, April, on thy fair face win the day;\
+>  Shall, April, on thy fair face win the day;\
 > We love thee, girl, but thou hast not a wile\
-> To move a prayer except—oh, haste away!
+>  To move a prayer except—oh, haste away!
 >
 > Come then, dear May; lead o'er the sea-waves dull\
-> The eager ship, the angel of the boon;\
+>  The eager ship, the angel of the boon;\
 > And when our arms are as our full hearts full,\
-> Then go or linger, dear and perfect June.
+>  Then go or linger, dear and perfect June.
 
 But my father, with his faith and the wonderful resiliency it brought him, recovered quickly enough to justify a resumption of his task. Dr. Abram Coles came to see him at Washington and was astonished at my mother's daring in taking her patient out driving on her own responsibility and against his orders. She felt that he had no chance of recovery as long as he was confined to the artificially dried and overheated atmosphere of the house. And he immediately began to mend. We travelled very comfortably in a Pullman car to Elmira, New York, whence the following:
 
@@ -6193,25 +6246,27 @@ Then this comes in reply:
 
 The following poem, scribbled and scored and amended, I find on a half sheet of Broadlands notepaper; and I presume it belongs here. So careful was my father of his verses' polish, that it is necessary to indicate that he had apparently discarded these.
 
-> Give me thy peace,\
+::: {.verse}
+>     Give me thy peace,\
 > My heart is aching with unquietness:\
 > O, let its inharmonious beating cease,\
-> Thy hand upon it press.
+>     Thy hand upon it press.
 >
-> My Sun! my Day!\
+>     My Sun! my Day!\
 > Swift night and day betwixt, my world doth reel:\
 > Potter, take not thy hand from off the clay\
-> That whirls upon thy wheel.
+>     That whirls upon thy wheel.
 >
-> A darksome cloud\
+>     A darksome cloud\
 > Lo! from the shadowy place doth sweep;\
 > But to the earth my heart shall not be bowed—\
-> In thee we wake and sleep.
+>     In thee we wake and sleep.
 >
-> I am a bubble\
+>     I am a bubble\
 > Upon thy ever moving, restless sea:\
 > Send me not only tossing, trespass, trouble—\
-> Take me down into thee!
+>     Take me down into thee!
+:::
 
 In the autumn of 1877 it was decided that the sick daughter must go to Italy. A childless and wealthy old relative of my mother's—not a brother, or a brother-in-law, by the way—was appealed to for the loan of £300 to help this young cousin of his—especially beloved by him and his wife—to recover her health. But he refused, writing a very affectionate letter with some conventionally religious jargon. He died intestate three months before the young cousin he would not help; but, fine man of business though he was, he found this world's currency so gravely depreciated that he could not negotiate in the other his £100,000, and had to leave it all behind him. Nevertheless, what was right must be, money or no money, and the journey was undertaken. The party comprised Mother, Lily, Mary, Irene and Ronald. They stayed at Mentone and Genoa, and then were drawn to Nervi by an advertisement of its Palazzo Cattaneo, which, the rent being very moderate, they took for the winter.
 
@@ -6249,8 +6304,8 @@ I think some true believers in my father may get a shock from this confession—
 
 [^fn348]: *Diary of an Old Soul*, November 3rd. And compare this: "Every common day, he who would be a live child of the living has to fight the God-denying look of things, to believe that, in spite of their look, they are God's and God is in them, and working his saving will in them." (*Castle Warlock*, vol. ii, p. 296.)
 
-> and then—
->
+and then—
+
 > Through all the fog, through all earth's wintery sighs,\
 > I scent Thy spring, I feel the eternal air,\
 > Warm, soft, and dewy, filled with flowery eyes,\
@@ -6288,29 +6343,31 @@ Strahan, though he adhered to his refusal of *Paul Faber's* serial production, b
 
 Enclosed is this sacredly playful poem to the sick daughter:
 
+::: {.verse}
 > [To my Elfie]{.smallcaps}.
 >
 > Lammie, lying and sighing\
-> Under the Orange-tree,\
+>  Under the Orange-tree,\
 > With brother and sisters round thee trying\
-> To shelter and comfort thee—
+>  To shelter and comfort thee—
 >
 > Mother giving thee clover,\
-> Mother giving thee milk,\
+>  Mother giving thee milk,\
 > Longing to cover thee up and over\
-> With love as fine as silk—
+>  With love as fine as silk—
 >
 > Father sends thee a bleat\
-> Over mountain and flat;\
+>  Over mountain and flat;\
 > He would give thee his wool and eyes and feet,\
-> If only you would grow fat.
+>  If only you would grow fat.
 >
 > But all is well, my blossom—\
-> The lovely strong *I AM*,\
+>  The lovely strong *I AM*,\
 > He who carries the lamb in his bosom,\
-> Is carrying thee, my lamb.
+>  Is carrying thee, my lamb.
 >
-> G.M.D.
+>             G.M.D.
+:::
 
 And now we are again privileged to see how prayer may be answered:
 
@@ -6325,7 +6382,7 @@ And now we are again privileged to see how prayer may be answered:
 >
 > If to myself—"God sometimes interferes"—\
 > I said, my faith at once would be struck blind.\
-> I see him all in all, the living mind,\
+> I see him all in all, the lifing mind,\
 > Or nowhere in the vacant miles and years.\
 > A love he is that watches and that hears,\
 > Or but a mist fumed up from minds of men,\
@@ -6348,68 +6405,72 @@ But immediately came another surprise: my father was given a Civil List Pension:
 
 So my father with his chicks joined my mother with hers at the Villa Cattaneo—"a great house," he wrote to Carey Davies, "surrounded with orange trees, some full of fruit. We look straight South, nearly right down on the Mediterranean which delights us with colour." The following stanzas describe it; they exist only in roughest script, scored and altered with inter-breaking lines and alternative rimes, as though they had never quite pleased their writer. Yet they give a vivid picture of the great bare house, with its shabby mural paintings and quiet oratory:
 
+::: {.verse}
 > [Palazzo Cattaneo]{.smallcaps}.
 >
 > The house is dingy, hard and bare,\
-> Save foolish fancies on the walls;\
+>  Save foolish fancies on the walls;\
 > Cold iron guards the wide stone stair;\
-> Through empty ways the loud wind calls.
+>  Through empty ways the loud wind calls.
 >
 > Few curtains cloud the windows wide,\
-> Few carpets warm the spaces great;\
+>  Few carpets warm the spaces great;\
 > On marble floors the footsteps slide,\
-> Or stalk on tiles and slabs of slate.
+>  Or stalk on tiles and slabs of slate.
 >
 > Yet house we never yet have found\
-> So fitted to our loves and works—\
+>  So fitted to our loves and works—\
 > Though scarce it has from roof to ground,\
-> A spot where simple beauty lurks.
+>  A spot where simple beauty lurks.
 >
 > The cause is plain, nor hard to say—\
-> Here we have room for all our clan:\
+>  Here we have room for all our clan:\
 > An ample hall for food or play,\
-> Or song to cheer the inner man;
+>  Or song to cheer the inner man;
 >
 > And rooms enough for day and night,\
-> And some for welcome friends' repose:\
+>  And some for welcome friends' repose:\
 > Room, room, blest room, in width and height,\
-> For verse to burgeon out of prose.
+>  For verse to burgeon out of prose.
 >
 > And, last and sweetest, down below,\
-> A hidden, lowly silent room,\
+>  A hidden, lowly silent room,\
 > Where any hour the heart may go\
-> To gather light amid its gloom.
+>  To gather light amid its gloom.
 >
 > The Virgin on the altar-stone\
-> Nor yet has troubled any prayer;\
+>  Nor yet has troubled any prayer;\
 > She stands there silent and alone,\
-> Nor grudges that we the place should share.
+>  Nor grudges that we the place should share.
 >
 > And so the house, with room for guest,\
-> With lofty hall, and stairways wide,\
+>  With lofty hall, and stairways wide,\
 > With quiet cell for hoping rest,\
-> Thank God! has all our need supplied.
+>  Thank God! has all our need supplied.
+:::
 
 At Christmas he wrote this greeting:
 
+::: {.verse}
 > [Written for my Friends, Christmas]{.smallcaps}, 1877, [Nervi]{.smallcaps}.
 >
 > They all were looking for a king\
-> To slay their foes, and lift them high:\
+>  To slay their foes, and lift them high:\
 > He came a little baby thing\
-> That made a woman cry.
+>  That made a woman cry.
 >
 > O Son of Man, to right my lot\
-> Nought but thy presence can avail;\
+>  Nought but thy presence can avail;\
 > Yet on the road thy wheels are not,\
-> Nor on the sea thy sail.
+>  Nor on the sea thy sail.
 >
 > My why or when thou wilt not heed,\
-> But come down thine own secret stair,\
+>  But come down thine own secret stair,\
 > That thou may'st answer all my need,\
-> Yea, every by-gone prayer.
+>  Yea, every by-gone prayer.
 >
 > [George MacDonald]{.smallcaps}.[^fn352]
+:::
 
 [^fn352]: Printed with slight variation in *Paul Faber, Surgeon*, vol. iii, p. 203; and with still more variation in *The Poetical Works*, vol. ii, p. 323.
 
@@ -6417,13 +6478,19 @@ A recurrent interest to students of my father is his love for stairways. We find
 
 [^fn353]: *Vide* p. 530.
 
+::: {.verse}
 > Oh, present Christ! make my eyes as keen as stings\
-> To see thee at their heart, the glory even of things; and—
->
-> Thou goest too. From every clod\
+> To see thee at their heart, the glory even of things;
+:::
+
+and—
+
+::: {.verse}
+>      Thou goest too. From every clod\
 > Into thy foot-print flows the indwelling wine;\
 > And in my daily bread, keen-eyed I greet\
 > Its being's heart, the very body of God.[^fn354]
+:::
 
 [^fn354]: *Diary of an Old Soul*, February 5th and 7th.
 
@@ -6433,10 +6500,12 @@ Once, forty years ago, I held conversation with my father on the laws of symboli
 
 ### CHAPTER II. PORTO FINO
 
+::: {.verse}
 > Be welcome, years! With your rich harvests come;\
-> Wither the body, and make rich the heart;\
+>  Wither the body, and make rich the heart;\
 > For who that bears the golden corn-sheaves home\
-> Will heed the paint rubbed from his groaning cart?[^fn356]
+>  Will heed the paint rubbed from his groaning cart?[^fn356]
+:::
 
 [^fn356]: Cf. "The New Year," *Poetical Works*, vol. ii, p. 210.
 
@@ -6461,32 +6530,34 @@ THUS opened, perhaps, the heaviest burdened of all the twenty-seven years, with 
 
 To my mother, with the solace of nursing taken away, the world for a while seemed awful and meaningless. Shaken to the very foundations of her soul, death gave little rest from his terror. For a while, as is common till eyes and hands get accustomed to their grim uselessness, all sense of her daughter's nearness was denied her; and nothing short of this could make life tolerable. Each love of that brave woman's heart was a whole world placed in it. Yet when the most urgent of these duties was torn from her, the loss was not less terrible that ten other darling worlds remained hungry for her care, nor that their father was still needing her support and comforting. So that in reading the following poem, written upon her ensuing birthday, it will be seen how absolutely it was for my mother alone and only for the present aspect of her grief:
 
+::: {.verse}
 > [Porto Fino, November]{.smallcaps} 5, 1878.
 >
-> To tell thee that our blessed child\
+>  To tell thee that our blessed child\
 > Is watching thee from somewhere nigh,\
-> Mourns with thee when thy agony grows wild,\
+>  Mourns with thee when thy agony grows wild,\
 > Sits sometimes by thy bed while slow the hours go by,
 >
-> Were but to mock thy weary pain\
+>  Were but to mock thy weary pain\
 > With pleasant fancies of a half-held creed,\
-> To gather up and offer thee again\
+>  To gather up and offer thee again\
 > What thou hadst cast away as nothing to thy need.
 >
-> But when the Shepherd great was dead\
+>  But when the Shepherd great was dead\
 > Death did but let the Shepherd's glory out:\
-> She heard his voice and followed where he led—\
+>  She heard his voice and followed where he led—\
 > He were no Shepherd now, not leading her about.
 >
-> Take courage fresh, my Wife, this day\
+>  Take courage fresh, my Wife, this day\
 > Step out with me to find her new abode;\
-> We go together, cannot lose the way,\
+>  We go together, cannot lose the way,\
 > The wearier our feet, the shorter still the road.
 >
-> Let us go on. We do not care\
+>  Let us go on. We do not care\
 > For aught but life that is all one with love:\
-> We seek not death, but still we climb the stair\
+>  We seek not death, but still we climb the stair\
 > Where death is one wide landing to the rooms above.
+:::
 
 Is this too intimate a word between a father and mother over their loss, too passionate an epitome of their six-months' tears, to give an unheeding public? Surely not for those who have read thus far. These I would beg to turn, while the sense and sound of it are still in their hearts, and read once more *Love me, Beloved*, the marriage gift of George MacDonald to Louisa Powell. For, having done so, they will know, if perchance never before, what a divinely joyful, blessedly responsible gift may be this of marriage and child-bearing—poverty and hardship and bitter losses notwithstanding. As my father and mother gave this token of their rejoicing bondage to the world, so do I think they will approve my giving for them this token of the tears that came of that same bonding together.
 
@@ -6550,19 +6621,19 @@ So the year 1879 opened with renewed hopes. My eldest sister's birthday brought 
 > [For my Lily]{.smallcaps}.
 >
 > Child, I would give thee gifts untold,\
-> If power did equal will,\
+>  If power did equal will,\
 > Not merely things to have and hold,\
-> But joys thy heart to fill.
+>  But joys thy heart to fill.
 >
 > I would not give my child a stone,\
-> But bread whereby to live:\
+>  But bread whereby to live:\
 > Thy God sees nothing not his own,\
-> And only has to give.
+>  And only has to give.
 >
 > But human billows swell and dip,\
-> Winds blow from every part;\
+>  Winds blow from every part;\
 > Then wonder not, although God's ship\
-> Take long to reach thy heart.
+>  Take long to reach thy heart.
 >
 > [George MacDonald]{.smallcaps}.
 
@@ -6748,19 +6819,21 @@ As I have said already, many friends were sad about the enterprise, in spite of 
 But I dare not let any criticism of my own—I being perforce external to the heart of the enterprise—detract from the truth that my mother's interpretation of the *Pilgrim's Progress* created a profound impression upon everyone susceptible to such spiritual art. Dean Stanley was high in praise of its sanctity, Burne-Jones of its beauty. A daughter of the then Bishop of Carlisle, Miss Mary M. Goodwin, tells me how in 1881, when she was a girl, she had a bitter disappointment in being prevented by illness from seeing the play, and how our friend, Mrs. George Moore, told my father of it. "So George MacDonald quietly took up a bit of paper, wrote on it, folded it, and gave it to my sister, saying, 'Give her that with my love.' The disappointment was healed by the message, which was this poem:
 
 ::: {.verse}
-> 'Pain and sorrow,\
+>  'Pain and sorrow,\
 > Plough and harrow,\
 > For the seed its place to find;\
-> For the growing\
-> Still the blowing\
+>  For the growing\
+>  Still the blowing\
 > Of the Spirit's thinking wind;\
-> For the corn that it will bear,\
-> Love eternal everywhere.'"
+>  For the corn that it will bear,\
+>  Love eternal everywhere.'"
 :::
 
 Miss Goodwin tells how a few years later she saw the performance at Carlisle and took them a dog-cartful of flowers for the Land of Beulah. "No one," she adds, "who ever saw it could forget Mr. Greatheart, or the beauty and reverence of the whole thing."
 
-But always the hard and lovable work was rewarded by the Italian winters beneath gorgeous blue skies, amidst the olive woods, palms and roses, and the contentment of home. Drives were often taken up into the Maritime Alps with their wonderful villages, that seemed to have climbed up to look over the heads of other things . . . each with its church standing highest, the guardian of the flock of houses beneath it, whence were seen many a water-course, mostly dry, with lovely oleanders growing in the middle of it; over multitudinous oliveyards and vineyards; over mills with great wheels, and little ribbons of water to drive them—running sometimes along the tops of walls to get at their work; over rugged pines, and ugly, verdureless, raw hillsides—away to the sea, lying in the heat like a heavenly vat in which all the tails of all the peacocks God was making, lay steeped in their proper dye.[^fn372]
+But always the hard and lovable work was rewarded by the Italian winters beneath gorgeous blue skies, amidst the olive woods, palms and roses, and the contentment of home. Drives were often taken up into the Maritime Alps with their wonderful villages, that seemed
+
+> to have climbed up to look over the heads of other things . . . each with its church standing highest, the guardian of the flock of houses beneath it, whence were seen many a water-course, mostly dry, with lovely oleanders growing in the middle of it; over multitudinous oliveyards and vineyards; over mills with great wheels, and little ribbons of water to drive them—running sometimes along the tops of walls to get at their work; over rugged pines, and ugly, verdureless, raw hillsides—away to the sea, lying in the heat like a heavenly vat in which all the tails of all the peacocks God was making, lay steeped in their proper dye.[^fn372]
 
 [^fn372]: *A Rough Shaking* (1891), p. 41.
 
@@ -6796,8 +6869,8 @@ If ever room more than justified the idea of its planning, it was that room. It 
 
 [^fn377]: This is interesting as particularly recalled by a historian distinguished for his meticulous accuracy. The remark was often made by my father.
 
-> Then he continues:
->
+Then he continues:
+
 > I remember a lecture of his on Shakespeare's *Julius Cæsar* in which he compared Cæsar to the more bragging kind of Irishman. Unfortunately there was an Irishman present; but he was quite pacified at the end by the lecturer saying he himself was a Highlander and therefore liable to the same Celtic temptation.
 
 Mr. Maurice further refers to another day when my father was lecturing on Shakespeare's Sonnets.
@@ -6854,8 +6927,7 @@ Another fine instance is before me of my mother's resource in entertainment. If 
 > Here every bad picture\
 > Finds refuge from stricture;\
 > Or any old grudge\
-> That refuses to budge,
->
+> That refuses to budge,\
 > We'll make it the tomb\
 > For all sorts of gloom,\
 > The out-of-door path\
@@ -7043,24 +7115,24 @@ While in the North my father spent a few days at Huntly, where his cousin, James
 > I have just come home from preaching in that great old church, in which I think I was only once in my life before, and am not sure of that. I think it would hold 2,000 if crammed. They had no service in the congregational place. . . . Here is a little poem I wrote for the O'Neills' little boy [in Belfast] who is dying of disease of the hip-joint. . . .
 >
 > I want to go, like other boys,\
-> Out in the shining day;\
+>  Out in the shining day;\
 > Dear Lord, I want to make a noise,\
-> And run about and play.
+>  And run about and play.
 >
 > My weakness makes my mother sad;\
-> Oh, set me on my feet!\
+>  Oh, set me on my feet!\
 > It would make father very glad\
-> To meet me in the street!
+>  To meet me in the street!
 >
 > Ah, wilt thou not appear one day,\
-> And smile, and say to me,\
+>  And smile, and say to me,\
 > "Rise up, my child, and come and play"?\
-> And I shall go with thee.
+>  And I shall go with thee.
 >
 > Thou wilt at last, whate'er befall,\
-> Come out to find thy boy;\
+>  Come out to find thy boy;\
 > And then my heart will be too small\
-> For half of its great joy.
+>  For half of its great joy.
 >
 > . . . We had such a lovely sky last night of purest gold and blue clouds, a sort of Japanese blue, such as I seemed never to have seen before—in long streaks in the north. There is no night in clear weather at this time of year. . . .
 
@@ -7154,7 +7226,7 @@ But to return. There was never the least hope of even temporary betterment in my
 A heart-rending letter then tells of my mother's journey with Lilia and the two other girls, and of the patient's self-control in the train, sitting bolt upright, showing no fatigue, and coughing, to my mother's amazement, not at all; but my mother adds words fraught with sadness for us who owe her everything we are and have, yet so often have failed and hurt her:
 
 ::: {.center}
-*Mrs*. G.M.D. *to her Husband*.
+*Mrs. G.M.D. to her Husband*.
 :::
 
 > C\. C. B.,\
@@ -7267,6 +7339,7 @@ THIS and the next chapter cover the years from 1881 to 1897, and hold little but
 
 [^fn391]: *Poetical Works*, vol. ii, p. 410.
 
+::: {.verse}
 > When I awake from sleep,\
 > Lord, I am still with thee;\
 > For while I slumbered deep,\
@@ -7284,6 +7357,7 @@ THIS and the next chapter cover the years from 1881 to 1897, and hold little but
 > Lets his ideal scoff him!\
 > Lord, what is man\
 > That thou art mindful of him?[^fn392]
+:::
 
 [^fn392]: *Ibid*, vol. ii, p. 331. The second of these three seems to have escaped publication.
 
@@ -7364,29 +7438,29 @@ The new house on the Embankment was "dedicated" in a religious service on July 2
 > [For the Dedication of Shelley House]{.smallcaps}.
 >
 > Lord, this earth so high and great,\
-> All its floors and stairs and towers,\
+>  All its floors and stairs and towers,\
 > All its splendours and its state,\
-> Is thy Father's house and ours.
+>  Is thy Father's house and ours.
 >
 > But like birds in sheltering wood,\
-> Nests we build of warmer stuff,\
+>  Nests we build of warmer stuff,\
 > Lest thy strong house-angels should\
-> All unwittingly be rough.
+>  All unwittingly be rough.
 >
 > Lord, this house is all Thine own,\
-> All and whole and every part;\
+>  All and whole and every part;\
 > Let the guard around it thrown\
-> Be Thy presence in its heart.
+>  Be Thy presence in its heart.
 >
 > Thine is every bed and chair,\
-> Every table, every book:—\
+>  Every table, every book:—\
 > Meet us up and down the stair;\
-> Talk with us in every nook.
+>  Talk with us in every nook.
 >
 > Thine is every servant-hand,\
-> Thine each foot upon the floor;\
+>  Thine each foot upon the floor;\
 > Never shall the Master stand\
-> Waiting at un-opened door.[^fn394]
+>  Waiting at un-opened door.[^fn394]
 
 [^fn394]: The poem was first published in *The Vineyard*, April 1912, vol. iv.
 
@@ -7832,37 +7906,39 @@ Yet in spite of his youthful spirituality, my father would often feel the oppres
 
 But early in that year (1897) my father, being then seventy-three, the eczema became alarming, so gravely did it interfere with sleep. It was a constant torture—no less—and my father's sadness increased. He realized that his brain sometimes would not respond to his imagination, though he set himself a course of reading as if to discipline his fatigue into some renewal of life. Then even this became difficult. But my mother's devotion to him, her indomitable hope for his recovery, were as apparent in the letters she wrote to me, giving instances of his wit and humour suddenly breaking through his increasing taciturnity, as to my sister Irene, who alone of the eleven was now left at home. Once his breakfast egg was unusually large, and he quietly remarked, as my mother opened it for him, "It must have taken two hens to lay that one." Little messages he would send in her letters as "Yes; give him my interminable love," sometimes adding a sentence in his own now very shaky hand. He soon needed more nursing than my mother and sisters could give. He had a devoted and trained man and woman to help, and his gratitude for simplest services was in a way heart-rending. The suffering, I say, was terrible. It looked as though for a spell Satan, the sceptic and materialist, still in doubt if the faith of even a saint could survive his testing of it, was allowed to try his hand once again. To the earlier days of this sleep-forbidding torture belong, I think, these lines, which, with their many erasures and substituted words, are not quite easy to disentangle: it must be remembered also that such odds and ends of unpolished verse were no more intended for publication than his letters. My only addition is the punctuation.
 
+::: {.verse}
 > "*O that thou wouldst rend the heavens and come down!*"
 >
 > Come through the gloom of clouded skies,\
-> The slow dim rain and fog athwart,\
+>  The slow dim rain and fog athwart,\
 > Through East winds keen and wrong and lies,\
-> Come and make strong my hopeless heart.
+>  Come and make strong my hopeless heart.
 >
 > Come through the sickness and the pain,\
-> The sore unrest that tosses still,\
+>  The sore unrest that tosses still,\
 > The aching dark that hides the gain—\
-> Come and arouse my fainting will.
+>  Come and arouse my fainting will.
 >
 > Come through the prate of foolish words,\
-> The Science with no Lord behind,\
+>  The Science with no Lord behind,\
 > Through all the pangs of untuned chords\
-> Speak wisdom to my shaken mind.
+>  Speak wisdom to my shaken mind.
 >
 > Through all the fears—that spirits bow—\
-> Of what hath been or may befall,\
+>  Of what hath been or may befall,\
 > Come down and talk with me, for thou\
-> Canst tell me all about them all.
+>  Canst tell me all about them all.
 >
 > Come, Lord of Life—here is thy seat,\
-> Heart of all joy below, above—\
+>  Heart of all joy below, above—\
 > One minute let me kiss thy feet\
-> And name the names of those I love.
+>  And name the names of those I love.
 >
 > For, when thou comest, well I know\
-> Thou wast not all the time away;\
+>  Thou wast not all the time away;\
 > And strong I rise, when thou dost go,\
-> To meet the dark another day.
+>  To meet the dark another day.
+:::
 
 My father's dejection was akin to Job's; and if at his worst, just before his deliverance from the evil thing came, he even echoed the words of his Master that God had forsaken him, his spirit was thereupon commended to God.
 
@@ -7881,9 +7957,9 @@ But a time came when my mother, worn out with clinging to hopes which increasing
 [^fn427]: My sister Winifred had married C. E. Troup, now Sir Edward Troup, K.C.B., in January, 1897. My sister Irene married Cecil Brewer, the celebrated architect, in May, 1904.
 
 > Many a wrong and its curing song;\
-> Many a road, and many an inn;\
+>  Many a road, and many an inn;\
 > Room to roam, but only one home\
-> For all the world to win![^fn428]
+>  For all the world to win![^fn428]
 
 [^fn428]: "Eve, the eternal Mother's Song," *Lilith*, p. 316; given also in *Phantastes*, 1st ed., p. 286.
 
